@@ -15,8 +15,12 @@ intro: >
   PHY-layer mechanisms that prevent unauthorized CSI-based localization and sensing,
   including open-source implementations on programmable radio platforms
   (<a href="https://github.com/open-sdr/openwifi" target="_blank" rel="noopener">openwifi/FPGA</a>).
+  Within <a href="https://paises-6g.eu/" target="_blank" rel="noopener">PAISES-6G</a>,
+  I work on electromagnetic signal obfuscation to preserve user privacy in both
+  wireless local area and cellular networks.
 
 directions:
+  - privacy-preserving signal obfuscation for wireless local area and cellular networks
   - distributed platoon formation and coordination via V2X communication
   - hybrid model-based and data-driven misbehavior detection for safety-critical platooning
   - stochastic and AI-assisted modeling of wireless sensing

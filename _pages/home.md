@@ -20,8 +20,14 @@ permalink: /
 {% include research-interests.html %}
 
 <div class="callout callout-info" markdown="0">
-<div class="callout-title"><i class="fa-solid fa-handshake callout-icon"></i> New Industrial Collaboration — Movyon</div>
-<p>Consultancy collaboration with <a href="https://www.movyon.com" target="_blank" rel="noopener">Movyon</a> on the project <strong>"Development of Algorithms for the Automatic Detection of Traffic Events"</strong>, securing €30,000 in funding as Principal Consultant.</p>
+<div class="callout-title"><i class="fa-solid fa-wifi callout-icon"></i> Researcher at CNIT — PAISES-6G</div>
+<p>Since 1 October 2026, I have been a researcher at <a href="https://www.cnit.it/en/" target="_blank" rel="noopener">CNIT</a>, working on <a href="https://paises-6g.eu/" target="_blank" rel="noopener">PAISES-6G</a> under the scientific supervision of Prof. Francesco Gringoli. Our work focuses on electromagnetic signal obfuscation to protect user privacy in wireless local area and cellular networks.</p>
+<p>We collaborate with <a href="https://www.stefaniabartoletti.info/" target="_blank" rel="noopener">Prof. Stefania Bartoletti</a> and the team led by <a href="https://pbluc3m.github.io/" target="_blank" rel="noopener">Prof. Pablo Serrano</a>, coordinator of PAISES-6G.</p>
+</div>
+
+<div class="callout callout-info" markdown="0">
+<div class="callout-title"><i class="fa-solid fa-handshake callout-icon"></i> Industrial Collaboration — Movyon</div>
+<p>Consultancy collaboration with <a href="https://www.movyon.com" target="_blank" rel="noopener">Movyon</a> on the project <strong>"Development of Algorithms for the Automatic Detection of Traffic Events"</strong>, securing €30,000 in funding as Principal Investigator.</p>
 </div>
 
 
@@ -50,9 +56,11 @@ L. Ghiro, C. Pezzoni, M. Franceschini, R. Lo Cigno.<br>
 
 ### About me
 
-I am an Assistant Professor (RTD-a) at the [Department of Information Engineering](https://www.unibs.it/it/ateneo/organizzazione/dipartimenti/ingegneria-dellinformazione-dii), [University of Brescia](https://www.unibs.it/it), where I am part of the [ANS Lab](https://ans.unibs.it) directed by Prof. Francesco Gringoli and Prof. Renato Lo Cigno.
+I am a Researcher at [CNIT](https://www.cnit.it/en/), where I work on privacy-preserving wireless communications within [PAISES-6G](https://paises-6g.eu/) under the scientific supervision of Prof. Francesco Gringoli.
 
-I received my BSc (2014), MSc (2017, *cum laude*), and PhD (2021) in Computer Science from the University of Trento, advised by Prof. Renato Lo Cigno and Prof. Leonardo Maccari.
+Previously, I was an Assistant Professor (RTD-a) at the [Department of Information Engineering](https://www.unibs.it/it/ateneo/organizzazione/dipartimenti/ingegneria-dellinformazione-dii), [University of Brescia](https://www.unibs.it/it), from 2023 to 2026, working in the [ANS Lab](https://ans.unibs.it) directed by Prof. Francesco Gringoli and Prof. Renato Lo Cigno.
+
+I received my MSc in Computer Science (2017, *cum laude*) and PhD in Information and Communication Technology (2021) from the University of Trento. My PhD advisors were Prof. Renato Lo Cigno and Prof. Leonardo Maccari.
 My PhD thesis focused on *Centrality Routing and Blockchain Technologies in Distributed Networks*.
 From 2021 to 2023 I was a Postdoctoral Researcher between the University of Trento and the University of Brescia.
 In 2019–2020 I was a Visiting Scholar at [Northeastern University](https://www.northeastern.edu), Boston (USA), hosted by Prof. Stefano Basagni within the Institute for the Wireless Internet of Things.

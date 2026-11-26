@@ -1,11 +1,17 @@
 # Thesis students supervised — shown on the Resume page.
 # Fields: name, university, degree, year, title, file (optional)
 # If 'file' is set, the thesis title becomes a link to /thesis/<file>
+- name: Luca Alberti
+  university: University of Brescia
+  degree: BSc
+  year: "2026/27"
+  title: "Studio e Sviluppo di un Protocollo V2X per proteggere Vulnerable Road Users"
+
 - name: Riccardo Modina
   university: University of Brescia
   degree: MSc
   year: "2025/26"
-  title: "Estensione di un Classificatore di Anomalie Veicolari per riconoscere Malfunzionamenti del Radar e proteggere platoon"
+  title: "Sviluppo e Studio di un Rilevatore di Attacchi Datareplay in Sistemi di Guida Cooperativa"
   file:
 
 - name: Alex Marchi

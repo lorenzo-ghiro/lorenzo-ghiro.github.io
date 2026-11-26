@@ -2,9 +2,9 @@
 # STEP 1: Your Identity (required)
 # ============================================================
 name: 'Lorenzo Ghiro'
-title: 'Assistant Professor, PhD in Information and Communication Technology'
-institution: 'University of Brescia, Italy<br><a href="https://www.cnit.it/en/">CNIT</a> - Consorzio Nazionale Interuniversitario per le Telecomunicazioni'
-email: lorenzo.ghiro@unibs.it
+title: 'Researcher, PhD in Information and Communication Technology'
+institution: '<a href="https://www.cnit.it/en/">CNIT</a> — National Inter-University Consortium for Telecommunications, Italy'
+email: lorenzo.ghiro@cnit.it
 photo: ghiro.png  # place your photo in images/
 
 # ============================================================
@@ -28,7 +28,7 @@ content_width: "1400px"      # max width of main content area (e.g. 1200px, 1600
 content_padding: "2rem"    # left/right padding inside the main content area (2rem, 4rem, 6rem, etc.)
 bg_primary: "#FFFFFF"      #FAFCFF  # main page background color
 bg_secondary: "#e6edf7"      # sidebar / cards background color
-description: "Academic webpage of Dr. Lorenzo Ghiro"
+description: "Lorenzo Ghiro, researcher at CNIT working on wireless privacy, signal obfuscation, and cooperative vehicular networks."
 baseurl: ""
 url: "https://lorenzoghiro.com"
 
@@ -115,6 +115,7 @@ scholar:
     reversed: "reversed"
 
 exclude:
+  - "Link to CV_LG"
   - Gemfile
   - Gemfile.lock
   - update_bootstrap.sh

@@ -1,10 +1,15 @@
 # Thesis students supervised — shown on the Resume page.
 # Fields: name, university, degree, year, title
+- name: Luca Alberti
+  university: University of Brescia
+  year: "2026/27"
+  title: "Studio e Sviluppo di un Protocollo V2X per proteggere Vulnerable Road Users"
+
 - name: Riccardo Modina
   university: University of Brescia
   degree: MSc
   year: "2025/26"
-  title: "Estensione di un Classificatore di Anomalie Veicolari per riconoscere Malfunzionamenti del Radar e proteggere platoon"
+  title: "Sviluppo e Studio di un Rilevatore di Attacchi Datareplay in Sistemi di Guida Cooperativa"
 
 - name: Alex Marchi
   university: University of Brescia
@@ -47,4 +52,3 @@
   degree: BSc
   year: "2018/19"
   title: "BGP and Load Centrality"
-  year: 1956

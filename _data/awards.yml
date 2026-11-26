@@ -1,4 +1,5 @@
-# Awards and honors — shown on the Resume page.
-- name: "Best Paper Award — IEEE VNC 2021: \"On the Progressive Introduction of Heterogeneous CACC Capabilities\""
-- name: "Google Scholar: 388 citations (302 since 2021) | h-index: 9 | i10-index: 9"
-- name: "Scopus: 180 citations | h-index: 8"
+# Research awards — rendered on the Resume page.
+- name: "Best Paper Award — IEEE VNC 2021"
+  year: 2021
+  paper: "On the Progressive Introduction of Heterogeneous CACC Capabilities"
+  authors: "M. Segata, Lorenzo Ghiro, and R. Lo Cigno"

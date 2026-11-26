@@ -25,19 +25,38 @@ permalink: /resume/
 <div class="section-card" markdown="0">
 <h3>Skills</h3>
 
+<h4 class="skills-section-label">Telecommunications &amp; Networks</h4>
+<div class="skill-chips">
+  <span class="skill-chip">Wireless communications and networks</span>
+  <span class="skill-chip">Computer networks</span>
+  <span class="skill-chip">Vehicular communications and V2X</span>
+  <span class="skill-chip">Wireless PHY/MAC protocol design</span>
+  <span class="skill-chip">Network simulation and emulation</span>
+  <span class="skill-chip">Protocol and distributed-system performance evaluation</span>
+  <span class="skill-chip">Integrated communication and sensing</span>
+</div>
+
+<h4 class="skills-section-label">Methods &amp; Systems</h4>
+<div class="skill-chips">
+  <span class="skill-chip">Algorithm design and evaluation</span>
+  <span class="skill-chip">Distributed systems</span>
+  <span class="skill-chip">AI-assisted wireless systems</span>
+  <span class="skill-chip">Optimization methods</span>
+  <span class="skill-chip">Discrete-event simulation</span>
+  <span class="skill-chip">Mobility and road-traffic simulation</span>
+  <span class="skill-chip">Experimental prototyping</span>
+  <span class="skill-chip">FPGA implementation</span>
+</div>
+
 <h4 class="skills-section-label">Academic &amp; Research</h4>
 <div class="skill-chips">
   <span class="skill-chip">Scientific writing</span>
-  <!-- <span class="skill-chip">Grant proposal writing</span> -->
+  <span class="skill-chip">IEEE/ACM technical program committees</span>
   <span class="skill-chip">University teaching (BSc/MSc)</span>
-  <span class="skill-chip">MSc/BSc thesis supervision</span>
-  <span class="skill-chip">TPC member (IEEE/ACM)</span>
-  <span class="skill-chip">Peer reviewer</span>
+  <span class="skill-chip">BSc/MSc thesis supervision</span>
+  <span class="skill-chip">Peer review</span>
   <span class="skill-chip">Conference presentations</span>
-  <span class="skill-chip">Network simulation &amp; emulation</span>
-   <span class="skill-chip">Vehicular networks</span>
-  <span class="skill-chip">Wireless PHY/MAC design</span>
-  <span class="skill-chip">Distributed algorithm design</span>
+  <span class="skill-chip">Research proposal development</span>
 </div>
 
 <h4 class="skills-section-label" style="margin-top:var(--space-5);">Tools &amp; Technologies</h4>
@@ -82,10 +101,10 @@ permalink: /resume/
     <img src="{{ site.baseurl }}/images/skills/DES.png" alt="Discrete Event Simulation">
     <span>DES Sim.</span>
   </span>
-  <span class="skill-item">
-    <img src="{{ site.baseurl }}/images/skills/rdp.png" alt="Discrete Event Simulation">
-    <span>Remote Admin</span>
-  </span>
+  <a class="skill-item" href="https://www.gurobi.com" target="_blank" rel="noopener">
+    <img src="{{ site.baseurl }}/images/skills/gurobi.png" alt="Gurobi">
+    <span>Gurobi</span>
+  </a>
 </div>
 </div>
 
@@ -110,13 +129,6 @@ permalink: /resume/
     University of Trento, Department of Information Engineering and Computer Science
   </div>
 </div>
-<div class="cv-entry">
-  <div class="cv-period">2014</div>
-  <div class="cv-body">
-    <strong>BSc in Computer Science</strong> (106/110)<br>
-    University of Trento, Department of Information Engineering and Computer Science
-  </div>
-</div>
 </div>
 
 <!-- ======================================================
@@ -125,7 +137,16 @@ permalink: /resume/
 <div class="section-card" markdown="0">
 <h3>Work Experience</h3>
 <div class="cv-entry">
-  <div class="cv-period">Oct 2023 – present</div>
+  <div class="cv-period">Oct 2026 – present</div>
+  <div class="cv-body">
+    <strong>Researcher</strong><br>
+    <a href="https://www.cnit.it/en/" target="_blank" rel="noopener">CNIT — National Inter-University Consortium for Telecommunications</a><br>
+    PAISES-6G: electromagnetic signal obfuscation for user privacy in wireless local area and cellular networks.<br>
+    Scientific supervisor: Prof. Francesco Gringoli.
+  </div>
+</div>
+<div class="cv-entry">
+  <div class="cv-period">Oct 2023 – Sep 2026</div>
   <div class="cv-body">
     <strong>Assistant Professor (RTD-a)</strong><br>
     University of Brescia, Department of Information Engineering
@@ -146,14 +167,6 @@ permalink: /resume/
     Hosted by Prof. Stefano Basagni, Institute for the Wireless Internet of Things (Dir. Prof. Tommaso Melodia). Research on distributed systems and blockchain integration in IoT environments.
   </div>
 </div>
-<!-- <div class="cv-entry">
-  <div class="cv-period">2017</div>
-  <div class="cv-body">
-    <strong>High School Teacher</strong><br>
-    I.T.E. "Cesare Battisti" and I.I.S.S. "Galileo Galilei", Bolzano (Italy)<br>
-    Imperative and OOP, Computer Science fundamentals, Computer Networks, databases.
-  </div>
-</div> -->
 </div>
 
 <!-- ======================================================
@@ -164,7 +177,7 @@ permalink: /resume/
 <div class="cv-entry">
   <div class="cv-body">
     <strong>Development of Algorithms for the Automatic Detection of Traffic Events</strong><br>
-    Role: Principal Consultant &nbsp;·&nbsp; Budget Secured: €30,000<br>
+    Role: Principal Investigator &nbsp;·&nbsp; Budget Secured: €30,000<br>
     Company: <a href="https://www.movyon.com" target="_blank" rel="noopener">Movyon</a>, controlled by Autostrade per l'Italia S.p.A.
   </div>
 </div>
@@ -193,10 +206,25 @@ permalink: /resume/
 <div class="section-card" markdown="0">
 <h3>Research Projects</h3>
 <div class="cv-entry">
-  <div class="cv-period">2024 – 2025</div>
+  <div class="cv-period">Oct 2026 – present</div>
   <div class="cv-body">
-    <strong>BE-SAFE: Cyclist Safety in Smart Cities — A UNITA Consortium Research Project</strong> — <a href="https://besafe-unita.github.io/besafe/" target="_blank" rel="noopener">besafe-unita.github.io/besafe</a><br>
-    Building SUMO scenario for the evaluation of Cyclists Safety.
+    <strong><a href="https://paises-6g.eu/" target="_blank" rel="noopener">PAISES-6G</a></strong><br>
+    Design, implementation, and experimental validation of physical-layer signal obfuscation to protect user privacy in wireless local area and cellular networks, under the scientific supervision of Prof. Francesco Gringoli at CNIT. The work limits unauthorized CSI-based localization and sensing while preserving communication performance, including implementation and evaluation using reconfigurable intelligent surfaces (RIS).<br>
+    Collaboration with <a href="https://www.stefaniabartoletti.info/" target="_blank" rel="noopener">Prof. Stefania Bartoletti</a> and the team led by <a href="https://pbluc3m.github.io/" target="_blank" rel="noopener">Prof. Pablo Serrano</a>, project coordinator.
+  </div>
+</div>
+<div class="cv-entry">
+  <div class="cv-period">2026 – 2027</div>
+  <div class="cv-body">
+    <strong>BE-SAFE Next</strong> — UNITA Advanced Grant — <a href="https://besafe-unita.github.io/besafe/" target="_blank" rel="noopener">Project website</a><br>
+    Scientific lead for the evolution of BE-SAFE into an AI-powered, V2X-enabled system for predicting and mitigating cyclist risk. Activities cover distributed sensing, real-time mobility and infrastructure data fusion, machine-learning-based risk prediction, and cooperative V2X safety information, with experimental validation in realistic smart-city environments as a goal.
+  </div>
+</div>
+<div class="cv-entry">
+  <div class="cv-period">2025 – 2026</div>
+  <div class="cv-body">
+    <strong>BE-SAFE: Bicycle Safety for Mobility and Active Riding in Smart Cities</strong> — UNITA Starting Grant — <a href="https://besafe-unita.github.io/besafe/" target="_blank" rel="noopener">Project website</a><br>
+    Scientific lead for the design and simulation of V2X communication and networked mobility components for cyclist safety. Development of a SUMO–Veins–Plexe environment to evaluate communication-assisted safety interventions in heterogeneous urban traffic, supporting cyclist-risk assessment and infrastructure planning.
   </div>
 </div>
 <div class="cv-entry">
@@ -257,45 +285,48 @@ permalink: /resume/
 </div>
 </div>
 
+<div class="section-card" markdown="0">
+<h3>Research Collaborations</h3>
+<div class="cv-entry"><div class="cv-body"><strong>Universidad Carlos III de Madrid (UC3M), Spain</strong><br>User localization through electromagnetic signal analysis and privacy countermeasures based on signal obfuscation, including reconfigurable intelligent surfaces (RIS).</div></div>
+<div class="cv-entry"><div class="cv-body"><strong>Marmara University, Istanbul, Türkiye</strong><br>Optimization and simulation of dynamic wireless charging systems for electric vehicles.</div></div>
+<div class="cv-entry"><div class="cv-body"><strong>Northeastern University, Boston, USA</strong><br>Blockchain technologies for distributed systems, IoT, and communication networks, initiated during a six-month visiting period.</div></div>
+<div class="cv-entry"><div class="cv-body"><strong>University of Beira Interior, Portugal; Transilvania University of Brașov, Romania; Public University of Navarre, Spain</strong><br>Cyclist-risk assessment, mobility simulation, sensor-based monitoring, and V2X communications within the BE-SAFE collaboration.</div></div>
+<div class="cv-entry"><div class="cv-body"><strong>University of Rome Tor Vergata, Italy</strong><br>Secure and privacy-preserving wireless communication and sensing.</div></div>
+<div class="cv-entry"><div class="cv-body"><strong>University of Trento, Italy</strong><br>Cooperative driving, CACC coordination, and vehicular network simulation.</div></div>
+</div>
+
 <!-- ======================================================
      Teaching
      ====================================================== -->
 <div class="section-card" markdown="0">
 <h3>Teaching Experience</h3>
-<p><strong>Total: 322 hours of classroom teaching</strong></p>
+<p><strong>Total completed university teaching: 342 classroom hours as of November 2026</strong></p>
 <div class="cv-entry">
-  <div class="cv-period">2021 – 2026</div>
+  <div class="cv-period">2021/22 – 2026/27</div>
   <div class="cv-body">
     <strong>Vehicular Networks &amp; Cooperative Driving</strong> (MSc) — University of Brescia<br>
-    30h/semester · English · Simulation and modeling of cooperative driving (SUMO, OMNeT++, Veins, Plexe); CACC algorithm design and evaluation.
+    30h/academic year · English · Simulation and modeling of cooperative driving (SUMO, OMNeT++, Veins, Plexe); CACC algorithm design and evaluation.
   </div>
 </div>
 <div class="cv-entry">
-  <div class="cv-period">2021 – 2026</div>
+  <div class="cv-period">2021/22 – 2026/27</div>
   <div class="cv-body">
     <strong>Elements of Telecommunication Networks</strong> (BSc) — University of Brescia<br>
-    20h/semester · Italian · IP subnetting, routing, MAC protocols, TCP congestion control, network emulation.
+    20h/academic year · Italian · IP subnetting, routing, MAC protocols, TCP congestion control, network emulation.
   </div>
 </div>
 <div class="cv-entry">
   <div class="cv-period">2021/22</div>
   <div class="cv-body">
     <strong>Distributed Systems 2</strong> (MSc) — University of Trento<br>
-    24h/semester · English · Broadcast protocols, gossip-based failure detection, DHT, blockchain fundamentals.
+    24h/academic year · English · Broadcast protocols, gossip-based failure detection, agent-based modeling, DHT, blockchain fundamentals.
   </div>
 </div>
 <div class="cv-entry">
-  <div class="cv-period">2017 – 2019</div>
+  <div class="cv-period">2017/18 – 2018/19</div>
   <div class="cv-body">
     <strong>Algorithms and Data Structures — Laboratory</strong> (BSc) — University of Trento<br>
-    24h/semester · Italian · C++ graph and algorithm exercises, algorithmic problem-solving.
-  </div>
-</div>
-<div class="cv-entry">
-  <div class="cv-period">2017</div>
-  <div class="cv-body">
-    <strong>High School Teacher</strong> — I.T.E. "Cesare Battisti" and I.I.S.S. "Galileo Galilei", Bolzano<br>
-    OOP, Computer Science fundamentals, Computer Networks, databases.
+    24h/academic year · Italian · C++ graph and algorithm exercises, algorithmic problem-solving.
   </div>
 </div>
 </div>
@@ -320,7 +351,7 @@ permalink: /resume/
 {% for student in site.data.students %}
 <tr style="border-bottom: 1px solid var(--border-color);">
   <td style="padding: var(--space-3); font-weight:500;">{{ student.name }}</td>
-  <td class="col-degree" style="padding: var(--space-3); color:var(--text-secondary); white-space:nowrap;">{{ student.degree }}</td>
+  <td class="col-degree" style="padding: var(--space-3); color:var(--text-secondary); white-space:nowrap;">{{ student.degree | default: "—" }}</td>
   <td class="col-year" style="padding: var(--space-3); color:var(--text-muted); white-space:nowrap;">{{ student.year }}</td>
   <td style="padding: var(--space-3); color:var(--text-secondary); font-size:0.875rem;">
     {% if student.file and student.file != "" %}
@@ -344,7 +375,15 @@ permalink: /resume/
 <h3>Academic Service</h3>
 <div class="cv-entry">
   <div class="cv-period">2027</div>
-  <div class="cv-body"><strong>TPC Member</strong> — IEEE Vehicular Technology Conference (VTC) Spring 2027</div>
+  <div class="cv-body"><strong>TPC Member</strong> — <a href="https://www.comsoc.org/conferences-events/ieee-wireless-communications-and-networking-conference-2027" target="_blank" rel="noopener">IEEE Wireless Communications and Networking Conference (WCNC) 2027</a></div>
+</div>
+<div class="cv-entry">
+  <div class="cv-period">2027</div>
+  <div class="cv-body"><strong>TPC Member</strong> — <a href="https://events.vtsociety.org/vtc2027-spring/" target="_blank" rel="noopener">IEEE Vehicular Technology Conference (VTC) Spring 2027</a><br>Reviewing service completed.</div>
+</div>
+<div class="cv-entry">
+  <div class="cv-period">2026</div>
+  <div class="cv-body"><strong>TPC Member</strong> — ACM Workshop on Wireless Network Testbeds, Experimental Evaluation and Characterization (WiNTECH)</div>
 </div>
 <div class="cv-entry">
   <div class="cv-period">2026</div>
@@ -366,6 +405,70 @@ permalink: /resume/
   <div class="cv-period">2022</div>
   <div class="cv-body"><strong>Web Chair</strong> — IEEE Wireless On-demand Network Systems and Services (WONS)</div>
 </div>
+</div>
+
+<div class="section-card" markdown="0">
+<h3>Peer Review</h3>
+<p>Reviewer for international journals, conferences, and workshops.</p>
+<details open><summary>Journals</summary>
+<ul>
+<li>IEEE Transactions on Mobile Computing (2023, 2026)</li>
+<li>Elsevier Ad Hoc Networks (2019, 2026)</li>
+<li>Elsevier Computer Communications (2022–2026)</li>
+<li>Elsevier Computer Networks (2023)</li>
+<li>IEEE/ACM Transactions on Networking (2021–2023)</li>
+<li>IEEE Journal on Selected Areas in Communications (2023)</li>
+<li>IEEE Vehicular Technology Magazine (2025)</li>
+<li>Hindawi Mobile Information Systems (2021–2023)</li>
+<li>Elsevier Science of Computer Programming (2022)</li>
+<li>John Wiley &amp; Sons Security and Communication Networks (2023)</li>
+<li>John Wiley &amp; Sons Transactions on Emerging Telecommunications Technologies (2020–2021)</li>
+</ul>
+</details>
+<details><summary>Conferences and workshops</summary>
+<ul>
+<li>ACM International Conference on Modeling, Analysis and Simulation of Wireless and Mobile Systems (2019, 2025–2026)</li>
+<li>ACM Workshop on Mobility in the Evolving Internet Architecture (2022)</li>
+<li>ACM Workshop on Wireless Network Testbeds, Experimental Evaluation and Characterization (2025–2026)</li>
+<li>ACM/IEEE International Conference on Internet of Things Design and Implementation (2020)</li>
+<li>IEEE 5G World Forum (2020)</li>
+<li>IEEE Consumer Communications &amp; Networking Conference (2024)</li>
+<li>IEEE European Control Conference (2026)</li>
+<li>IEEE European Conference on Networks and Communications &amp; 6G Summit (2023)</li>
+<li>IEEE Future Networks World Forum (2023–2024)</li>
+<li>IEEE Global Communications Conference (2019, 2022–2025)</li>
+<li>IEEE International Conference on Communications (2021, 2023, 2026)</li>
+<li>IEEE International Conference on Communications, Networks, and Satellites (2023)</li>
+<li>IEEE International Conference on Distributed Computing Systems (2020)</li>
+<li>IEEE International Conference on Computer Communications (2020, 2026–2027)</li>
+<li>IEEE International Conference on Sensing, Communication, and Networking (2019–2020)</li>
+<li>IEEE International Workshop on Computer Aided Modelling and Design of Communication Links and Networks (2024)</li>
+<li>IEEE Vehicular Networking Conference (2023–2026)</li>
+<li>IEEE Vehicular Technology Conference (Spring 2025; Spring and Fall 2026)</li>
+<li>IEEE Wireless Communications and Networking Conference (2023–2025)</li>
+<li>IEEE/CIC International Conference on Communications in China (2023–2024)</li>
+<li>IFIP International Conference on Distributed Applications and Interoperable Systems (2022)</li>
+<li>IFIP Networking Conference (2021, 2024)</li>
+<li>International Conference on Wireless On-Demand Network Systems and Services (2024)</li>
+<li>Annual Mediterranean Ad Hoc Networking Workshop (2018)</li>
+<li>Asia-Pacific Conference on Communications (2022)</li>
+<li>International Conference on Communication Systems &amp; Networks (2021)</li>
+<li>International Symposium on Modeling and Optimization in Mobile, Ad Hoc, and Wireless Networks (2019)</li>
+</ul>
+</details>
+</div>
+
+<div class="section-card" markdown="0">
+<h3>Research Awards</h3>
+{% for award in site.data.awards %}
+<div class="cv-entry">
+  <div class="cv-period">{{ award.year }}</div>
+  <div class="cv-body"><strong>{{ award.name }}</strong><br>
+    <em>{{ award.paper }}</em><br>
+    {{ award.authors }}
+  </div>
+</div>
+{% endfor %}
 </div>
 
 <!-- ======================================================
