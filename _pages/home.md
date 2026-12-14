@@ -27,7 +27,7 @@ permalink: /
 
 <div class="callout callout-info" markdown="0">
 <div class="callout-title"><i class="fa-solid fa-handshake callout-icon"></i> Industrial Collaboration — Movyon</div>
-<p>Consultancy collaboration with <a href="https://www.movyon.com" target="_blank" rel="noopener">Movyon</a> on the project <strong>"Development of Algorithms for the Automatic Detection of Traffic Events"</strong>, securing €30,000 in funding as Principal Investigator.</p>
+<p>Consultancy collaboration with <a href="https://www.movyon.com" target="_blank" rel="noopener">Movyon</a> on the project <strong>"Development of Algorithms for the Automatic Detection of Traffic Events"</strong> as Principal Investigator.</p>
 </div>
 
 
